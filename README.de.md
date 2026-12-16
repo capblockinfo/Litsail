@@ -13,11 +13,21 @@ Importiere dein eigenes Abo oder einen Server. Dein Anbieter stellt die Server b
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 Die APK erfordert Android 8 oder neuer und ein System für 64-Bit-ARM-Apps.
+
+### Pro in Litsail Direct für Mac wiederherstellen
+
+Die DMG-Version erfordert Pro und läuft ab macOS 13 auf Macs mit Intel-Prozessor oder Apple Chip.
+
+1. Melde dich mit dem Apple Account an, mit dem du Pro gekauft hast, und aktiviere den iCloud-Schlüsselbund.
+2. Öffne Litsail aus dem Mac App Store und wähle **Einstellungen → Kauf wiederherstellen**, auch wenn Pro bereits aktiv ist.
+3. Öffne **Litsail Direct**. Wenn der Bildschirm zum Freischalten erscheint, wähle dort erneut **Kauf wiederherstellen**.
+
+Öffne die Version aus dem Mac App Store mindestens alle 7 Tage, um die Berechtigung zu bestätigen. Dein einmaliger Kauf bleibt gültig.
 
 ## Lokale Proxys · Vorschau 0.1.0
 
@@ -71,7 +81,7 @@ Passe Namen, Transport, TLS, SNI und ALPN nach den Vorgaben deines Anbieters an.
 
 Vorschau für iOS- und Android-Testversionen. Nach Anmeldung und Freigabe beim Anbieter entfällt die Werbung nur bei aktivem Abo und Verbindung mit dessen verifizierten Knoten. Bei Anbieterwechsel, Trennung oder Ablauf gelten die üblichen Werbeeinstellungen. Dauerhaftes Pro bleibt erhalten. Die Freigabe ist jederzeit widerrufbar.
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Anleitung](https://gfan.io/xboard.html?lang=de) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Anleitung](https://gfan.io/xboard.html?lang=de) · [XBoard (EN / 中文)](XBoard.md)
 
 Kontaktieren Sie uns für Domainregistrierung und Callback-Test. Noch kein Produktivbetrieb. Keine Passwörter, Tokens oder privaten Abo-Links senden.
 

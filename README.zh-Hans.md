@@ -17,13 +17,23 @@ Litsail 把订阅、节点和分流规则放在一起管理。导入服务商提
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) | 可在手机或平板上导入订阅 |
 | Android 手机 / 平板 | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | 直装包要求 Android 8+ 和 ARM64 |
 | Windows | [EXE 2.1.3](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) | x64 安装程序 |
-| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) | 在 Mac 上打开商店安装 |
+| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) | macOS 13+ · Intel / Apple silicon · Pro |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) | 在电视上搜索 Litsail，可用手机辅助导入 |
 | Android TV | [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | 与手机版共用安装包，系统须支持 64 位 ARM 应用及 Android 8+ |
 
-[官网最新下载](https://gfan.io/?lang=zh-Hans#platforms) · [直装文件 SHA-256 校验清单](https://downloads.gfan.io/releases/20261215/SHA256SUMS.txt)
+[官网最新下载](https://gfan.io/?lang=zh-Hans#platforms) · [20261215 版直装文件 SHA-256 校验清单](https://downloads.gfan.io/releases/20261215/SHA256SUMS.txt)
 
 如果只知道电视的处理器型号，请再确认系统是否支持 64 位应用。64 位芯片也可能运行 32 位 Android 系统。商店可用地区、购买要求与功能以对应设备上的版本为准。
+
+### 在 macOS 独立版中恢复 Pro 购买
+
+DMG 版需要 Pro，支持运行 macOS 13 或更高版本的 Intel 和 Apple 芯片 Mac。
+
+1. 使用购买 Pro 时的 Apple 账户登录，并开启 iCloud 钥匙串。
+2. 打开从 Mac App Store 安装的 Litsail，进入**设置 → 恢复购买**。即使已显示永久 Pro，也请执行这一步。
+3. 打开 **Litsail Direct**。如果仍显示解锁页面，再点一次**恢复购买**。
+
+每 7 天至少打开一次 Mac App Store 版以更新授权。永久 Pro 仍然有效，无需重复购买。
 
 ## 本机代理工具
 
@@ -67,7 +77,7 @@ Litsail 把订阅、节点和分流规则放在一起管理。导入服务商提
 3. 点击连接，按系统提示允许建立 VPN。打开一个新网页验证连接。
 4. 切换 Wi-Fi 或移动网络后，如网页没有恢复，先确认当前网络可用，再检查节点状态和订阅有效期。
 
-**购买与恢复**　iOS 版可一次性购买 Pro 移除广告。恢复购买请使用原购买账号。Mac 和 Apple TV 的连接权益请查看应用内说明。Pro 不包含第三方订阅或流量。
+**购买与恢复**　iOS 版可一次性购买 Pro 移除广告。恢复购买请使用原购买账号。Mac 独立版的恢复步骤见上方下载区。Pro 不包含第三方订阅或流量。
 
 ## 订阅合作与资助
 
@@ -75,7 +85,7 @@ Litsail 把订阅、节点和分流规则放在一起管理。导入服务商提
 
 面向 iOS 和 Android 测试版的厂商预览。用户在厂商网站登录并授权，套餐有效且连接该厂商已核验节点时免广告。 切换厂商、断开或到期后恢复原有广告策略。永久 Pro 不受影响，用户可随时解除授权。
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hans) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hans) · [XBoard (EN / 中文)](XBoard.md)
 
 请联系我们登记域名并联调回调。正式版尚未开放。请勿发送密码、令牌或私人订阅链接。
 

@@ -13,11 +13,21 @@
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 ‏يتطلب ملف APK نظام Android 8 أو أحدث مع دعم تطبيقات ARM بمعمارية 64 بت.
+
+### ‏استعادة شراء Pro في Litsail Direct على Mac
+
+‏تتطلب نسخة DMG ترخيص Pro وتعمل على أجهزة Mac المزودة بمعالج Intel أو شريحة Apple بنظام macOS 13 أو أحدث.
+
+1. ‏سجّل الدخول بحساب Apple الذي استخدمته لشراء Pro وفعّل سلسلة مفاتيح iCloud.
+2. ‏افتح نسخة Litsail التي نزّلتها من Mac App Store واختر **الإعدادات ← استعادة الشراء** حتى لو كان Pro مفعّلًا بالفعل.
+3. ‏افتح **Litsail Direct**. إذا ظهرت شاشة إلغاء القفل، فاختر **استعادة الشراء** مرة أخرى.
+
+‏افتح نسخة Mac App Store مرة واحدة على الأقل كل 7 أيام لتجديد التحقق. يظل الشراء الدائم ساريًا ولا يلزم الدفع مجددًا.
 
 ## ‏وكيل محلي · تجريبي 0.1.0
 
@@ -71,7 +81,7 @@
 
 معاينة لإصدارات الاختبار على iOS وAndroid. بعد تسجيل الدخول والموافقة على موقع مقدم الخدمة، تختفي الإعلانات فقط عند الاتصال بعقده المعتمدة أثناء سريان الاشتراك. تعود سياسة الإعلانات العادية عند تغيير مقدم الخدمة أو قطع الاتصال أو انتهاء الاشتراك. لا يتأثر Pro الدائم ويمكن إلغاء التفويض في أي وقت.
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [الدليل](https://gfan.io/xboard.html?lang=ar) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [الدليل](https://gfan.io/xboard.html?lang=ar) · [XBoard (EN / 中文)](XBoard.md)
 
 تواصل معنا لتسجيل النطاقات واختبار العودة إلى التطبيق. الإصدار العام قيد الإعداد. لا ترسل كلمات المرور أو الرموز أو روابط الاشتراك الخاصة.
 

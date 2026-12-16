@@ -13,11 +13,21 @@
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 APK 需要 Android 8 或更高版本，系統須支援 64 位 ARM 應用程式。
+
+### 在 macOS 獨立版回復 Pro 購買項目
+
+DMG 版需要 Pro，支援搭載 Intel 或 Apple 晶片且執行 macOS 13 或以上版本的 Mac。
+
+1. 使用購買 Pro 時的 Apple 帳號登入，並開啟「iCloud 鑰匙圈」。
+2. 開啟從 Mac App Store 安裝的 Litsail，選取**設定 → 回復購買**。即使已啟用永久 Pro，也請執行此步驟。
+3. 開啟 **Litsail Direct**。如果仍顯示解鎖畫面，請再按一次**回復購買**。
+
+每 7 天至少開啟一次 Mac App Store 版以更新授權。永久 Pro 仍然有效，無須重新購買。
 
 ## 本機代理工具 · 預覽版 0.1.0
 
@@ -71,7 +81,7 @@ Rust 核心支援 Shadowsocks、VMess、VLESS、Trojan、TUIC 和 Hysteria 2 等
 
 供 iOS 與 Android 測試版使用的廠商預覽。使用者在廠商網站登入並授權，訂閱有效且連線至該廠商已驗證的節點時可免廣告。 切換廠商、斷線或到期後恢復原有廣告政策。永久 Pro 不受影響，可隨時解除授權。
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hant) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hant) · [XBoard (EN / 中文)](XBoard.md)
 
 請聯絡我們登記網域並測試回呼。正式版尚未開放。請勿傳送密碼、權杖或私人訂閱連結。
 

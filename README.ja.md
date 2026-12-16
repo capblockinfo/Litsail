@@ -13,11 +13,21 @@
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 APK には Android 8 以降と 64 ビット ARM アプリに対応する OS が必要です。
+
+### Mac 版 Litsail Direct で Pro の購入を復元する
+
+DMG 版には Pro が必要です。macOS 13 以降を搭載した Intel Mac と Apple シリコン搭載 Mac に対応しています。
+
+1. Pro の購入に使った Apple Account でサインインし、iCloud キーチェーンを有効にします。
+2. Mac App Store 版の Litsail で「設定」から「購入を復元」を選びます。すでに Pro が有効な場合も、この操作を行ってください。
+3. **Litsail Direct** を開きます。ロック解除画面が表示されたら、ここでも「購入を復元」を選びます。
+
+認証を更新するには、7 日に 1 回以上 Mac App Store 版を開いてください。買い切りの Pro を再購入する必要はありません。
 
 ## ローカルプロキシ · プレビュー 0.1.0
 
@@ -71,7 +81,7 @@ Clash YAML または sing-box JSON を設定全体として読み込むと、対
 
 iOS・Android テスト版向けプレビューです。事業者のサイトでログインして許可すると、契約が有効な間、その事業者の確認済みノードに接続中のみ広告が非表示になります。 他社への切り替え、切断、期限切れで通常の広告設定に戻ります。買い切りの Pro に影響はなく、いつでも連携を解除できます。
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [使い方](https://gfan.io/xboard.html?lang=ja) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [使い方](https://gfan.io/xboard.html?lang=ja) · [XBoard (EN / 中文)](XBoard.md)
 
 ドメインの登録とコールバックのテストについてお問い合わせください。正式版は準備中です。パスワード、トークン、個人の購読 URL は送らないでください。
 

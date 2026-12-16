@@ -13,11 +13,21 @@ Importez votre abonnement ou votre serveur. Votre fournisseur définit le quota 
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 L’APK nécessite Android 8 ou une version ultérieure et la prise en charge des applications ARM 64 bits.
+
+### Restaurer Pro dans Litsail Direct pour Mac
+
+La version DMG nécessite Pro et fonctionne sur les Mac à processeur Intel ou à puce Apple sous macOS 13 ou version ultérieure.
+
+1. Connectez-vous avec le compte Apple utilisé pour acheter Pro et activez le trousseau iCloud.
+2. Dans la version de Litsail téléchargée sur le Mac App Store, choisissez **Réglages → Restaurer l’achat**, même si Pro est déjà actif.
+3. Ouvrez **Litsail Direct**. Si l’écran de déverrouillage apparaît, choisissez à nouveau **Restaurer l’achat**.
+
+Ouvrez la version du Mac App Store au moins une fois tous les 7 jours pour renouveler la vérification. Votre achat à vie reste valable.
 
 ## Proxy local · Aperçu 0.1.0
 
@@ -71,7 +81,7 @@ Modifiez le nom, le transport, TLS, SNI et ALPN selon les paramètres de votre f
 
 Aperçu pour les versions de test iOS et Android. Après connexion et autorisation sur le site du fournisseur, la publicité disparaît uniquement sur ses nœuds vérifiés avec un abonnement actif. Changer de fournisseur, se déconnecter ou arriver à échéance rétablit les règles habituelles. Pro à vie reste inchangé. L’autorisation est révocable à tout moment.
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=fr) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=fr) · [XBoard (EN / 中文)](XBoard.md)
 
 Contactez-nous pour enregistrer les domaines et tester le retour à l’application. Mise en production à venir. N’envoyez aucun mot de passe, jeton ou lien privé.
 

@@ -15,13 +15,23 @@ Manage multiple subscription sources, select a node and route traffic using your
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) | Import a subscription on your phone or tablet |
 | Android phones / tablets | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | The APK requires Android 8+ and ARM64 |
 | Windows | [EXE 2.1.3](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) | x64 installer |
-| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) | Open the store on your Mac |
+| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) | macOS 13+ · Intel / Apple silicon · Pro |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) | Search for Litsail on your TV and use a phone to help with import |
 | Android TV | [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | Same APK as mobile. Requires Android 8+ with 64-bit ARM app support |
 
-[Latest downloads](https://gfan.io/?lang=en#platforms) · [SHA-256 checksums for direct downloads](https://downloads.gfan.io/releases/20261215/SHA256SUMS.txt)
+[Latest downloads](https://gfan.io/?lang=en#platforms) · [SHA-256 for the 20261215 downloads](https://downloads.gfan.io/releases/20261215/SHA256SUMS.txt)
 
 A 64-bit TV processor can run a 32-bit OS. Check app support on the device before installing. Store availability, purchases and features vary by region, platform and release.
+
+### Restore Pro in Litsail Direct for Mac
+
+The DMG requires Pro and runs on Intel and Apple silicon Macs with macOS 13 or later.
+
+1. Sign in with the Apple Account you used to buy Pro and enable iCloud Keychain.
+2. In the Mac App Store version of Litsail, choose **Settings → Restore Purchase**, even if Pro is already active.
+3. Open **Litsail Direct**. If the unlock screen appears, choose **Restore Purchase** there too.
+
+Open the Mac App Store version at least once every 7 days to refresh verification. Your lifetime purchase stays valid.
 
 ## Local proxy tools
 
@@ -63,7 +73,7 @@ Native clients use a Rust core. Common node types include Shadowsocks, VMess, VL
 3. Connect, approve the system VPN prompt if shown and open a new page to test the connection.
 4. If traffic stalls after a network change, check network access, node status and subscription expiry.
 
-On iOS, a one-time Pro purchase removes ads. Use the original Apple Account to restore it. Check the Mac and Apple TV apps for connection entitlements. Pro does not include third-party subscriptions or data.
+On iOS, a one-time Pro purchase removes ads. Use the original Apple Account to restore it. For the standalone Mac edition, follow the Litsail Direct steps above. Pro does not include third-party subscriptions or data.
 
 ## Partnerships and sponsorships
 
@@ -71,7 +81,7 @@ On iOS, a one-time Pro purchase removes ads. Use the original Apple Account to r
 
 Provider preview for iOS and Android test builds. Sign in on your provider’s website and approve access. Ads are suppressed only while using that provider’s verified nodes with an active subscription. Switching providers, disconnecting or reaching expiry restores the normal ad policy. Permanent Pro is unchanged. You can unlink at any time.
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=en) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=en) · [XBoard (EN / 中文)](XBoard.md)
 
 Contact us to register the domains and test the callback. Production activation is pending. Never send passwords, tokens or private subscription links.
 

@@ -13,11 +13,21 @@
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 Для APK нужна версия Android от 8 с поддержкой 64-разрядных приложений ARM.
+
+### Как восстановить Pro в Litsail Direct для Mac
+
+Версия из DMG требует Pro и работает на Mac с процессором Intel или чипом Apple под управлением macOS 13 или новее.
+
+1. Войдите в Аккаунт Apple, с которого вы купили Pro, и включите Связку ключей iCloud.
+2. В версии Litsail из Mac App Store выберите **Настройки → Восстановить покупку**, даже если Pro уже активирован.
+3. Откройте **Litsail Direct**. Если появится экран разблокировки, снова выберите **Восстановить покупку**.
+
+Открывайте версию из Mac App Store хотя бы раз в 7 дней для подтверждения лицензии. Бессрочная покупка остаётся в силе.
 
 ## Локальный прокси · Бета 0.1.0
 
@@ -71,7 +81,7 @@
 
 Предварительная версия для тестовых сборок iOS и Android. После входа и подтверждения на сайте провайдера реклама отключается только при активной подписке и подключении к его проверенным узлам. При смене провайдера, отключении или истечении подписки возвращаются обычные правила. Бессрочный Pro сохраняется. Доступ можно отозвать в любое время.
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Инструкция](https://gfan.io/xboard.html?lang=ru) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Инструкция](https://gfan.io/xboard.html?lang=ru) · [XBoard (EN / 中文)](XBoard.md)
 
 Свяжитесь с нами для регистрации доменов и проверки возврата в приложение. Рабочая версия готовится. Не отправляйте пароли, токены и личные ссылки.
 

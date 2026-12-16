@@ -13,11 +13,21 @@
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 | Windows | [EXE 2.1.3 · x64](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) |
-| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) |
+| macOS | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) |
 | Android TV | [APK 1.0.19 · ARM64](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) |
 
 APK를 설치하려면 Android 8 이상과 64비트 ARM 앱 지원이 필요합니다.
+
+### Mac용 Litsail Direct에서 Pro 구매 복원하기
+
+DMG 버전은 Pro가 필요하며 macOS 13 이상을 실행하는 Intel 및 Apple Silicon Mac을 지원합니다.
+
+1. Pro를 구입한 Apple 계정으로 로그인하고 iCloud 키체인을 켭니다.
+2. Mac App Store에서 설치한 Litsail에서 **설정 → 구매 복원**을 선택합니다. 이미 Pro가 활성화되어 있어도 이 단계를 진행하세요.
+3. **Litsail Direct**를 엽니다. 잠금 해제 화면이 나타나면 **구매 복원**을 다시 선택합니다.
+
+인증을 갱신하려면 7일에 한 번 이상 Mac App Store 버전을 여세요. 평생 이용권을 다시 구입할 필요는 없습니다.
 
 ## 로컬 프록시 도구 · 미리 보기 0.1.0
 
@@ -71,7 +81,7 @@ Clash YAML 또는 sing-box JSON 전체 설정을 가져오면 지원되는 그�
 
 iOS 및 Android 테스트 버전용 미리보기입니다. 제공업체 사이트에서 로그인하고 승인하면 구독이 유효한 동안 해당 업체의 확인된 노드에 연결할 때만 광고가 사라집니다. 업체 변경, 연결 해제 또는 만료 시 원래 광고 정책으로 돌아갑니다. 영구 Pro에는 영향이 없으며 언제든지 연동을 해제할 수 있습니다.
 
-[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [사용 안내](https://gfan.io/xboard.html?lang=ko) · [XBoard (EN / 中文)](XBoard.md)
+[**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [사용 안내](https://gfan.io/xboard.html?lang=ko) · [XBoard (EN / 中文)](XBoard.md)
 
 도메인 등록 및 콜백 테스트는 문의해 주세요. 정식 버전은 준비 중입니다. 비밀번호, 토큰, 개인 구독 링크를 보내지 마세요.
 
