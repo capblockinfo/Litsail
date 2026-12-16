@@ -67,6 +67,15 @@ Edite nome, transporte, TLS, SNI e ALPN conforme a configuração do provedor.
 
 ## Parcerias e patrocínio
 
+### Plugin XBoard para provedores · 0.1.0 · Prévia
+
+Prévia para versões de teste do iOS e Android. Após entrar no site do provedor e autorizar o acesso, os anúncios ficam ocultos apenas ao usar os nós verificados desse provedor com uma assinatura ativa. Ao trocar de provedor, desconectar ou atingir a validade, volta a política habitual. O Pro permanente é mantido. Você pode revogar a autorização a qualquer momento.
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Guia](https://gfan.io/xboard.html?lang=pt) · [XBoard (EN / 中文)](XBoard.md)
+
+Entre em contato para registrar os domínios e testar o retorno ao aplicativo. Ainda não disponível em produção. Não envie senhas, tokens ou links privados.
+
+
 **[Contato](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Provedores podem enviar site, formato de exportação, dispositivos de destino e um exemplo sem credenciais para discutir a integração.
 
 **[Apoie o Litsail](mailto:info@gfan.io?subject=Litsail%20Sponsorship)**　Aceitamos apoio financeiro, equipamentos de teste, traduções e documentação. Confirme os detalhes por e-mail antes de enviar fundos.

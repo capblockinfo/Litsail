@@ -67,6 +67,15 @@ Clash YAML 또는 sing-box JSON 전체 설정을 가져오면 지원되는 그�
 
 ## 제휴 및 후원
 
+### XBoard 제휴사 플러그인 · 0.1.0 · 미리 보기
+
+iOS 및 Android 테스트 버전용 미리보기입니다. 제공업체 사이트에서 로그인하고 승인하면 구독이 유효한 동안 해당 업체의 확인된 노드에 연결할 때만 광고가 사라집니다. 업체 변경, 연결 해제 또는 만료 시 원래 광고 정책으로 돌아갑니다. 영구 Pro에는 영향이 없으며 언제든지 연동을 해제할 수 있습니다.
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [사용 안내](https://gfan.io/xboard.html?lang=ko) · [XBoard (EN / 中文)](XBoard.md)
+
+도메인 등록 및 콜백 테스트는 문의해 주세요. 정식 버전은 준비 중입니다. 비밀번호, 토큰, 개인 구독 링크를 보내지 마세요.
+
+
 **[문의](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　구독 서비스 제공업체는 홈페이지, 내보내기 형식, 대상 기기, 인증 정보를 제거한 예제를 보내 주세요.
 
 **[Litsail 후원](mailto:info@gfan.io?subject=Litsail%20Sponsorship)**　후원금, 테스트 기기, 번역 및 문서 지원을 환영합니다. 송금 전 이메일로 확인해 주세요.

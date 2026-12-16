@@ -67,6 +67,15 @@ Modifiez le nom, le transport, TLS, SNI et ALPN selon les paramètres de votre f
 
 ## Partenariats et soutien
 
+### Extension XBoard pour les fournisseurs · 0.1.0 · Aperçu
+
+Aperçu pour les versions de test iOS et Android. Après connexion et autorisation sur le site du fournisseur, la publicité disparaît uniquement sur ses nœuds vérifiés avec un abonnement actif. Changer de fournisseur, se déconnecter ou arriver à échéance rétablit les règles habituelles. Pro à vie reste inchangé. L’autorisation est révocable à tout moment.
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=fr) · [XBoard (EN / 中文)](XBoard.md)
+
+Contactez-nous pour enregistrer les domaines et tester le retour à l’application. Mise en production à venir. N’envoyez aucun mot de passe, jeton ou lien privé.
+
+
 **[Contact](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Pour intégrer votre service, indiquez votre site, le format d’export, les appareils ciblés et un exemple sans identifiants.
 
 **[Soutenir Litsail](mailto:info@gfan.io?subject=Litsail%20Sponsorship)**　Financement, appareils de test, traductions et documentation sont les bienvenus. Confirmez les modalités par e-mail avant tout versement.

@@ -67,6 +67,15 @@ Edita el alias, el transporte, TLS, SNI y ALPN según la configuración de tu pr
 
 ## Colaboración y patrocinio
 
+### Complemento de XBoard para proveedores · 0.1.0 · Prueba
+
+Vista previa para versiones de prueba de iOS y Android. Tras iniciar sesión y autorizar en la web del proveedor, se ocultan los anuncios solo al usar sus nodos verificados con una suscripción activa. Al cambiar de proveedor, desconectarse o vencer la suscripción se restaura la política habitual. Pro permanente se mantiene. Puede revocar el acceso en cualquier momento.
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Guía](https://gfan.io/xboard.html?lang=es) · [XBoard (EN / 中文)](XBoard.md)
+
+Contáctenos para registrar los dominios y probar el retorno a la aplicación. Aún no está en producción. No envíe contraseñas, tokens ni enlaces privados.
+
+
 **[Contacto](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Para integrar tu servicio, envíanos la web, el formato de exportación, los dispositivos de destino y un ejemplo sin credenciales.
 
 **[Patrocinar Litsail](mailto:info@gfan.io?subject=Litsail%20Sponsorship)**　Agradecemos financiación, equipos de prueba, traducciones y documentación. Confirma los detalles por correo antes de enviar fondos.

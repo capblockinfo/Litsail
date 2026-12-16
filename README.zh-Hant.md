@@ -67,6 +67,15 @@ Rust 核心支援 Shadowsocks、VMess、VLESS、Trojan、TUIC 和 Hysteria 2 等
 
 ## 合作與資助
 
+### XBoard 合作廠商外掛 · 0.1.0 · 預覽版
+
+供 iOS 與 Android 測試版使用的廠商預覽。使用者在廠商網站登入並授權，訂閱有效且連線至該廠商已驗證的節點時可免廣告。 切換廠商、斷線或到期後恢復原有廣告政策。永久 Pro 不受影響，可隨時解除授權。
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hant) · [XBoard (EN / 中文)](XBoard.md)
+
+請聯絡我們登記網域並測試回呼。正式版尚未開放。請勿傳送密碼、權杖或私人訂閱連結。
+
+
 **[聯絡我們](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　歡迎訂閱服務商提供公開主頁、匯出格式、目標裝置和移除個資的範例，洽談訂閱連結整合與相容測試。
 
 **[資助 Litsail](mailto:info@gfan.io?subject=Litsail%20Sponsorship)**　歡迎資金、測試裝置、翻譯和文件支援。資助前請透過電子郵件確認方式。

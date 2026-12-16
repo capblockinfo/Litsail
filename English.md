@@ -67,6 +67,15 @@ On iOS, a one-time Pro purchase removes ads. Use the original Apple Account to r
 
 ## Partnerships and sponsorships
 
+### XBoard partner plugin · 0.1.0 · Preview
+
+Provider preview for iOS and Android test builds. Sign in on your provider’s website and approve access. Ads are suppressed only while using that provider’s verified nodes with an active subscription. Switching providers, disconnecting or reaching expiry restores the normal ad policy. Permanent Pro is unchanged. You can unlink at any time.
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=en) · [XBoard (EN / 中文)](XBoard.md)
+
+Contact us to register the domains and test the callback. Production activation is pending. Never send passwords, tokens or private subscription links.
+
+
 We welcome subscription providers, control panel developers, community maintainers and sponsors.
 
 | Contact | What to include |

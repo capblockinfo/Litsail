@@ -67,6 +67,15 @@ Passe Namen, Transport, TLS, SNI und ALPN nach den Vorgaben deines Anbieters an.
 
 ## Kooperation & Förderung
 
+### XBoard-Plugin für Anbieter · 0.1.0 · Vorschau
+
+Vorschau für iOS- und Android-Testversionen. Nach Anmeldung und Freigabe beim Anbieter entfällt die Werbung nur bei aktivem Abo und Verbindung mit dessen verifizierten Knoten. Bei Anbieterwechsel, Trennung oder Ablauf gelten die üblichen Werbeeinstellungen. Dauerhaftes Pro bleibt erhalten. Die Freigabe ist jederzeit widerrufbar.
+
+[**LitsailPartner.zip ↓**](https://gfan.io/LitsailPartner.zip) · [Anleitung](https://gfan.io/xboard.html?lang=de) · [XBoard (EN / 中文)](XBoard.md)
+
+Kontaktieren Sie uns für Domainregistrierung und Callback-Test. Noch kein Produktivbetrieb. Keine Passwörter, Tokens oder privaten Abo-Links senden.
+
+
 **[Kontakt](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Anbieter können uns ihre Website, das Exportformat, Zielgeräte und ein anonymisiertes Beispiel schicken, um eine Integration zu besprechen.
 
 **[Litsail fördern](mailto:info@gfan.io?subject=Litsail%20Sponsorship)**　Wir freuen uns über finanzielle Unterstützung, Testgeräte, Übersetzungen und Dokumentation. Bitte kläre die Details vor einer Zahlung per E-Mail.
