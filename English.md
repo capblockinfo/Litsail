@@ -1,7 +1,8 @@
 <p align="center"><img src="litsail.svg" width="92" alt="Litsail"></p>
 <h1 align="center">Litsail</h1>
-<p align="center"><strong>Use your VPN and proxy subscriptions on phones, computers and TVs.</strong></p>
-<p align="center"><a href="https://github.com/capblockinfo/Litsail">简体中文</a> · English · <a href="https://gfan.io/">Website</a> · <a href="https://gfan.io/support.html">Support</a></p>
+<p align="center"><strong>VPN &amp; proxy client</strong></p>
+<p align="center"><strong>English</strong> · <a href="README.zh-Hans.md" lang="zh-Hans">简体中文</a> · <a href="README.zh-Hant.md" lang="zh-Hant">繁體中文</a> · <a href="README.ja.md" lang="ja">日本語</a> · <a href="README.ko.md" lang="ko">한국어</a> · <a href="README.de.md" lang="de">Deutsch</a><br><a href="README.es.md" lang="es">Español</a> · <a href="README.fr.md" lang="fr">Français</a> · <a href="README.it.md" lang="it">Italiano</a> · <a href="README.pt.md" lang="pt">Português</a> · <a href="README.ru.md" lang="ru">Русский</a> · <a href="README.ar.md" lang="ar">العربية</a></p>
+<p align="center"><a href="https://gfan.io/">Browser default ↗</a> · <a href="https://gfan.io/?lang=en#platforms">Downloads</a> · <a href="https://gfan.io/support.html?lang=en">Help</a> · <a href="mailto:info@gfan.io?subject=Litsail%20Partnership">Partnerships & sponsorships</a></p>
 
 [Downloads](#downloads) · [Local proxy tools](#local-proxy-tools) · [Features](#features) · [Partnerships and sponsorships](#partnerships-and-sponsorships)
 
@@ -18,7 +19,7 @@ Manage multiple subscription sources, select a node and route traffic using your
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) | Search for Litsail on your TV and use a phone to help with import |
 | Android TV | [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | Same APK as mobile. Requires Android 8+ with 64-bit ARM app support |
 
-[Latest downloads](https://gfan.io/#platforms) · [SHA-256 checksums for direct downloads](https://downloads.gfan.io/releases/20261215/SHA256SUMS.txt)
+[Latest downloads](https://gfan.io/?lang=en#platforms) · [SHA-256 checksums for direct downloads](https://downloads.gfan.io/releases/20261215/SHA256SUMS.txt)
 
 A 64-bit TV processor can run a 32-bit OS. Check app support on the device before installing. Store availability, purchases and features vary by region, platform and release.
 
@@ -34,7 +35,7 @@ A 64-bit TV processor can run a 32-bit OS. Check app support on the device befor
 
 Select one node from a local file, then point the application at the proxy. These tools listen on `127.0.0.1` and support TCP only. They do not route system or LAN traffic or apply subscription groups or rules. OpenWrt and NAS hardware testing is pending.
 
-[Installation, node selection and startup guide in Chinese →](https://gfan.io/local-clients.html)
+[Installation, node selection and startup guide →](https://gfan.io/local-clients.html?lang=en)
 
 ## Features
 
@@ -77,7 +78,7 @@ Email **[info@gfan.io](mailto:info@gfan.io)** with the subject “Subscription p
 
 ## Feedback and privacy
 
-[Open an issue](https://github.com/capblockinfo/Litsail/issues/new) with your device, OS, app version, import method, expected result and error message. **Keep live subscription URLs, QR codes, tokens, passwords and unredacted logs out of public issues.** For account, purchase or privacy questions, contact [support](https://gfan.io/support.html).
+[Open an issue](https://github.com/capblockinfo/Litsail/issues/new) with your device, OS, app version, import method, expected result and error message. **Keep live subscription URLs, QR codes, tokens, passwords and unredacted logs out of public issues.** For account, purchase or privacy questions, contact [support](https://gfan.io/support.html?lang=en).
 
 [Privacy policy](https://gfan.io/privacy-policy-en.html) · [Terms of service](https://gfan.io/service-terms-en.html) · [Website](https://gfan.io/)
 
