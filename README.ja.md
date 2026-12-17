@@ -77,13 +77,13 @@ Clash YAML または sing-box JSON を設定全体として読み込むと、対
 
 ## 提携とご支援
 
-### XBoard 事業者向けプラグイン · 0.1.0 · プレビュー
+### XBoard 事業者向けプラグイン · 0.2.0
 
-iOS・Android テスト版向けプレビューです。事業者のサイトでログインして許可すると、契約が有効な間、その事業者の確認済みノードに接続中のみ広告が非表示になります。 他社への切り替え、切断、期限切れで通常の広告設定に戻ります。買い切りの Pro に影響はなく、いつでも連携を解除できます。
+事業者の会員ページで「Litsail にインポートして広告非表示を許可」を選びます。接続せずにサブスクリプション全体を保存します。プランの有効期間中にその契約の確認済みノードに接続すると広告が非表示になります。 他社への切り替え、切断、期限切れで通常の広告設定に戻ります。買い切りの Pro に影響はなく、いつでも連携を解除できます。
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [使い方](https://gfan.io/xboard.html?lang=ja) · [XBoard (EN / 中文)](XBoard.md)
 
-ドメインの登録とコールバックのテストについてお問い合わせください。正式版は準備中です。パスワード、トークン、個人の購読 URL は送らないでください。
+ドメインの事前登録は不要です。管理画面、API、購読先は同一の HTTPS ホストとポートを使い、リダイレクトしないでください。Litsail の iOS 版 1.1.10 または Android 版 1.0.21 以降が必要です。個人用リンクやトークンは共有しないでください。
 
 
 **[お問い合わせ](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　サービス事業者の方はサイト、配信形式、対象端末、認証情報を削除した例を添えてご連絡ください。

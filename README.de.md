@@ -77,13 +77,13 @@ Passe Namen, Transport, TLS, SNI und ALPN nach den Vorgaben deines Anbieters an.
 
 ## Kooperation & Förderung
 
-### XBoard-Plugin für Anbieter · 0.1.0 · Vorschau
+### XBoard-Plugin für Anbieter · 0.2.0
 
-Vorschau für iOS- und Android-Testversionen. Nach Anmeldung und Freigabe beim Anbieter entfällt die Werbung nur bei aktivem Abo und Verbindung mit dessen verifizierten Knoten. Bei Anbieterwechsel, Trennung oder Ablauf gelten die üblichen Werbeeinstellungen. Dauerhaftes Pro bleibt erhalten. Die Freigabe ist jederzeit widerrufbar.
+Wählen Sie im Kundenportal „In Litsail importieren und Werbefreiheit erlauben“. Die App speichert das vollständige Abo ohne automatische Verbindung. Solange das Abo läuft, bleiben Verbindungen über dessen bestätigte Knoten werbefrei. Bei Anbieterwechsel, Trennung oder Ablauf gelten die üblichen Werbeeinstellungen. Dauerhaftes Pro bleibt erhalten. Die Freigabe ist jederzeit widerrufbar.
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Anleitung](https://gfan.io/xboard.html?lang=de) · [XBoard (EN / 中文)](XBoard.md)
 
-Kontaktieren Sie uns für Domainregistrierung und Callback-Test. Noch kein Produktivbetrieb. Keine Passwörter, Tokens oder privaten Abo-Links senden.
+Keine Domainregistrierung nötig. Portal, API und Abo müssen denselben HTTPS-Host und Port ohne Weiterleitung nutzen. Ab Litsail 1.1.10 für iOS oder 1.0.21 für Android. Teilen Sie keine privaten Links oder Tokens.
 
 
 **[Kontakt](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Anbieter können uns ihre Website, das Exportformat, Zielgeräte und ein anonymisiertes Beispiel schicken, um eine Integration zu besprechen.

@@ -77,13 +77,13 @@ Edita el alias, el transporte, TLS, SNI y ALPN según la configuración de tu pr
 
 ## Colaboración y patrocinio
 
-### Complemento de XBoard para proveedores · 0.1.0 · Prueba
+### Complemento de XBoard para proveedores · 0.2.0
 
-Vista previa para versiones de prueba de iOS y Android. Tras iniciar sesión y autorizar en la web del proveedor, se ocultan los anuncios solo al usar sus nodos verificados con una suscripción activa. Al cambiar de proveedor, desconectarse o vencer la suscripción se restaura la política habitual. Pro permanente se mantiene. Puede revocar el acceso en cualquier momento.
+En el portal de tu proveedor, elige «Importar en Litsail y autorizar el uso sin anuncios». Se guarda la suscripción completa sin conectar la VPN. Mientras el plan esté activo, conéctate a uno de sus nodos verificados para evitar anuncios. Al cambiar de proveedor, desconectarse o vencer la suscripción se restaura la política habitual. Pro permanente se mantiene. Puede revocar el acceso en cualquier momento.
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Guía](https://gfan.io/xboard.html?lang=es) · [XBoard (EN / 中文)](XBoard.md)
 
-Contáctenos para registrar los dominios y probar el retorno a la aplicación. Aún no está en producción. No envíe contraseñas, tokens ni enlaces privados.
+No hace falta registrar el dominio. El panel, la API y la suscripción deben usar el mismo host y puerto HTTPS sin redirecciones. Requiere Litsail 1.1.10 para iOS o 1.0.21 para Android, o posterior. No compartas enlaces privados ni tokens.
 
 
 **[Contacto](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Para integrar tu servicio, envíanos la web, el formato de exportación, los dispositivos de destino y un ejemplo sin credenciales.

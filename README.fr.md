@@ -77,13 +77,13 @@ Modifiez le nom, le transport, TLS, SNI et ALPN selon les paramètres de votre f
 
 ## Partenariats et soutien
 
-### Extension XBoard pour les fournisseurs · 0.1.0 · Aperçu
+### Extension XBoard pour les fournisseurs · 0.2.0
 
-Aperçu pour les versions de test iOS et Android. Après connexion et autorisation sur le site du fournisseur, la publicité disparaît uniquement sur ses nœuds vérifiés avec un abonnement actif. Changer de fournisseur, se déconnecter ou arriver à échéance rétablit les règles habituelles. Pro à vie reste inchangé. L’autorisation est révocable à tout moment.
+Dans votre espace client, choisissez « Importer dans Litsail et autoriser le mode sans publicité ». L’abonnement complet est enregistré sans connexion automatique. Utilisez un de ses nœuds vérifiés pendant sa validité pour masquer les publicités. Changer de fournisseur, se déconnecter ou arriver à échéance rétablit les règles habituelles. Pro à vie reste inchangé. L’autorisation est révocable à tout moment.
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Guide](https://gfan.io/xboard.html?lang=fr) · [XBoard (EN / 中文)](XBoard.md)
 
-Contactez-nous pour enregistrer les domaines et tester le retour à l’application. Mise en production à venir. N’envoyez aucun mot de passe, jeton ou lien privé.
+Aucun enregistrement du domaine requis. Le portail, l’API et l’abonnement doivent utiliser le même hôte et le même port HTTPS sans redirection. Dès Litsail 1.1.10 pour iOS ou 1.0.21 pour Android. Ne partagez ni liens privés ni jetons.
 
 
 **[Contact](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Pour intégrer votre service, indiquez votre site, le format d’export, les appareils ciblés et un exemple sans identifiants.

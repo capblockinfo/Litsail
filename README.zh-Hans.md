@@ -81,13 +81,13 @@ DMG 版需要 Pro，支持运行 macOS 13 或更高版本的 Intel 和 Apple 芯
 
 ## 订阅合作与资助
 
-### XBoard 合作厂商插件 · 0.1.0 · 预览版
+### XBoard 合作厂商插件 · 0.2.0
 
-面向 iOS 和 Android 测试版的厂商预览。用户在厂商网站登录并授权，套餐有效且连接该厂商已核验节点时免广告。 切换厂商、断开或到期后恢复原有广告策略。永久 Pro 不受影响，用户可随时解除授权。
+登录厂商会员中心，点击「导入 Litsail 并授权免广告」。应用会保存完整订阅，不会自动连接。套餐有效时，连接该订阅已核验的节点即可免广告。 切换厂商、断开或到期后恢复原有广告策略。永久 Pro 不受影响，用户可随时解除授权。
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hans) · [XBoard (EN / 中文)](XBoard.md)
 
-请联系我们登记域名并联调回调。正式版尚未开放。请勿发送密码、令牌或私人订阅链接。
+无需登记厂商域名。面板、接口与订阅须使用相同的 HTTPS 域名和端口，不能重定向。需要 Litsail iOS 版 1.1.10 或 Android 版 1.0.21 及以上。请勿分享私人订阅链接或令牌。
 
 
 欢迎订阅服务商、面板开发者和社区维护者参与兼容性测试，也欢迎个人与企业资助 Litsail。

@@ -77,13 +77,13 @@ Rust 核心支援 Shadowsocks、VMess、VLESS、Trojan、TUIC 和 Hysteria 2 等
 
 ## 合作與資助
 
-### XBoard 合作廠商外掛 · 0.1.0 · 預覽版
+### XBoard 合作廠商外掛 · 0.2.0
 
-供 iOS 與 Android 測試版使用的廠商預覽。使用者在廠商網站登入並授權，訂閱有效且連線至該廠商已驗證的節點時可免廣告。 切換廠商、斷線或到期後恢復原有廣告政策。永久 Pro 不受影響，可隨時解除授權。
+登入廠商會員中心，點選「匯入 Litsail 並授權免廣告」。App 會儲存完整訂閱，不會自動連線。方案有效期間，連線至該訂閱已驗證的節點即可免廣告。 切換廠商、斷線或到期後恢復原有廣告政策。永久 Pro 不受影響，可隨時解除授權。
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [使用指南](https://gfan.io/xboard.html?lang=zh-Hant) · [XBoard (EN / 中文)](XBoard.md)
 
-請聯絡我們登記網域並測試回呼。正式版尚未開放。請勿傳送密碼、權杖或私人訂閱連結。
+無須登記網域。面板、API 與訂閱須使用相同的 HTTPS 網域及連接埠，不可重新導向。需要 Litsail iOS 版 1.1.10 或 Android 版 1.0.21 以上。請勿分享私人訂閱連結或權杖。
 
 
 **[聯絡我們](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　歡迎訂閱服務商提供公開主頁、匯出格式、目標裝置和移除個資的範例，洽談訂閱連結整合與相容測試。

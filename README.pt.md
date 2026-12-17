@@ -77,13 +77,13 @@ Edite nome, transporte, TLS, SNI e ALPN conforme a configuração do provedor.
 
 ## Parcerias e patrocínio
 
-### Plugin XBoard para provedores · 0.1.0 · Prévia
+### Plugin XBoard para provedores · 0.2.0
 
-Prévia para versões de teste do iOS e Android. Após entrar no site do provedor e autorizar o acesso, os anúncios ficam ocultos apenas ao usar os nós verificados desse provedor com uma assinatura ativa. Ao trocar de provedor, desconectar ou atingir a validade, volta a política habitual. O Pro permanente é mantido. Você pode revogar a autorização a qualquer momento.
+Na área do cliente, escolha «Importar para o Litsail e autorizar o uso sem anúncios». A assinatura completa é salva sem conexão automática. Com o plano ativo, use um dos nós verificados da assinatura para ocultar os anúncios. Ao trocar de provedor, desconectar ou atingir a validade, volta a política habitual. O Pro permanente é mantido. Você pode revogar a autorização a qualquer momento.
 
 [**LitsailPartner.zip ↓**](https://github.com/capblockinfo/Litsail/raw/refs/heads/main/LitsailPartner.zip) · [gfan.io](https://gfan.io/LitsailPartner.zip) · [Guia](https://gfan.io/xboard.html?lang=pt) · [XBoard (EN / 中文)](XBoard.md)
 
-Entre em contato para registrar os domínios e testar o retorno ao aplicativo. Ainda não disponível em produção. Não envie senhas, tokens ou links privados.
+Não é preciso registrar o domínio. Painel, API e assinatura devem usar o mesmo host e porta HTTPS, sem redirecionamentos. Requer Litsail 1.1.10 para iOS ou 1.0.21 para Android ou superior. Não compartilhe links privados nem tokens.
 
 
 **[Contato](mailto:info@gfan.io?subject=Litsail%20Subscription%20Partnership)**　Provedores podem enviar site, formato de exportação, dispositivos de destino e um exemplo sem credenciais para discutir a integração.
