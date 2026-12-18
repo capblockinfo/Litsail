@@ -15,7 +15,7 @@ Manage multiple subscription sources, select a node and route traffic using your
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) | Import a subscription on your phone or tablet |
 | Android phones / tablets | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | The APK requires Android 8+ and ARM64 |
 | Windows | [EXE 2.1.3](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) | x64 installer |
-| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) | macOS 13+ · Intel / Apple silicon · Pro |
+| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) | macOS 13+ · Intel / Apple silicon · Pro |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) | Search for Litsail on your TV and use a phone to help with import |
 | Android TV | [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | Same APK as mobile. Requires Android 8+ with 64-bit ARM app support |
 

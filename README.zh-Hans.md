@@ -17,7 +17,7 @@ Litsail 把订阅、节点和分流规则放在一起管理。导入服务商提
 | iPhone / iPad | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=iphone) | 可在手机或平板上导入订阅 |
 | Android 手机 / 平板 | [Google Play](https://play.google.com/store/apps/details?id=com.capblocksl.litsail) · [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | 直装包要求 Android 8+ 和 ARM64 |
 | Windows | [EXE 2.1.3](https://downloads.gfan.io/releases/20261215/LitsailVPN-2.1.3-win-x64.exe) | x64 安装程序 |
-| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) · [DMG 1.0.5](https://downloads.gfan.io/releases/20261217/Litsail-Direct-1.0.5.dmg) · [SHA-256](https://downloads.gfan.io/releases/20261217/SHA256SUMS-23.txt) | macOS 13+ · Intel / Apple silicon · Pro |
+| Mac | [Mac App Store](https://apps.apple.com/app/litsail/id6782580284?platform=mac) | macOS 13+ · Intel / Apple silicon · Pro |
 | Apple TV | [App Store](https://apps.apple.com/app/litsail/id6782580284?platform=tv) | 在电视上搜索 Litsail，可用手机辅助导入 |
 | Android TV | [APK 1.0.19](https://downloads.gfan.io/releases/20261215/Litsail-1.0.19-arm64-v8a.apk) | 与手机版共用安装包，系统须支持 64 位 ARM 应用及 Android 8+ |
 
